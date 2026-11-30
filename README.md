@@ -118,8 +118,10 @@ Proven track record in creating administrative software and competing in tech ch
 ### ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
-<a href="https://github.com/luisHidalgo-git">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=luisHidalgo-git&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=luisHidalgo-git&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <a href="https://github.com/luisHidalgo-git">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=luisHidalgo-git&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub stats for Luis Angel Hidalgo Vazquez">
+  </a>
+  <a href="https://github.com/luisHidalgo-git">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisHidalgo-git&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Most used programming languages">
+  </a>
 </p> 
