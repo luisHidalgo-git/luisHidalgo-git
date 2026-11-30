@@ -13,53 +13,6 @@ Results-oriented Backend Developer and Multiplatform Technologies student with a
 
 Proven track record in creating administrative software and competing in tech challenges, seeking to bring my analytical skills to a dynamic development environment 
 
-## Skills
-
-```text
-Backend Development          Data Analysis
-Database Management          Software Architecture
-Administrative Systems       Cybersecurity Fundamentals
-Networking                   Technical Support
-Problem Solving              Multiplatform Technologies
-```
-
-## Experience
-
-### IT and Technical Support
-
-- Provided comprehensive support for computer equipment, ensuring operational and network connectivity.
-- Diagnosed and resolved technical incidents through calls, chat, and on-site support.
-- Assisted users and departments with troubleshooting, hardware, software, and network requests.
-
-### HackMT Capital One — 2025
-
-- Participated in a fintech challenge focused on banking technology.
-- Developed an automated savings proposal designed to improve spending analysis and help users organize their finances.
-
-### HackMT MROSYS — 2026
-
-- Collaborated on a strategy for analyzing delivery routes in Monterrey, Nuevo León.
-- Worked with a system of agents running in parallel and incorporating risk factors into decision-making.
-- Integrated sudden risk events to improve route-related decisions.
-
-## Education
-
-- **Greenford College, London** — 2026
-- **Technological Institute of Durango** — Engineering in Multiplatform Software Development, 2022–2025
-
-## Certifications
-
-- **Fortinet Networking Cybersecurity** — 2026
-- **Cisco Networking** — 2026
-- **Technological Institute of Durango**
-  - Implemented a strategy to authorize credit and assign clients to banks.
-  - Applied clustering to analyze user behavior.
-- **State Mathematics and Science Competition** — 2025
-
-## Language
-
-- **English:** Advanced
-
 ## Best *Projects*
 <table>
 <tr>
