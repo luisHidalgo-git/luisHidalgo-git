@@ -1,6 +1,6 @@
 <div align="center">
 <h1 align="center">Hi, I'm <a href="https://luishidalgo-git.github.io/Portfolio/">Luis Angel Hidalgo Vazquez</a> 👋</h1>
-<h3 align="center">Multiplatform Software Engineering Student | Backend Developer</h3>
+<h3 align="center">Multiplatform Software Engineering</h3>
 </div>
 
 <img src="images/presentaciongit.jpeg">
@@ -9,15 +9,9 @@
 
 ## About me
 
-I am an ambitious and results-oriented backend developer with experience in multiplatform technologies, international exchange, and advanced English. I am focused on data analysis, secure database management, and the development of reliable software solutions.
+Results-oriented Backend Developer and Multiplatform Technologies student with advanced English and international exchange experience. Focused on data analysis, secure database management, and developing robust IT solutions. 
 
-I have experience creating administrative software, participating in technical challenges and hackathons, and providing IT support for computer equipment and technical requests. I enjoy solving problems through clear, secure, and well-structured applications.
-
-- 🌎 Based in Monterrey, Nuevo León, Mexico
-- 💻 Backend development and data analysis
-- 🗣️ Advanced English
-- 🔗 [Portfolio](https://luishidalgo-git.github.io/Portfolio/)
-- ✉️ [hidalgovazquezluisangel2004@gmail.com](mailto:hidalgovazquezluisangel2004@gmail.com)
+Proven track record in creating administrative software and competing in tech challenges, seeking to bring my analytical skills to a dynamic development environment 
 
 ## Skills
 
