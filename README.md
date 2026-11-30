@@ -1,14 +1,70 @@
 <div align="center">
-<h1 align="center">Hi, I am <a href="https://luishidalgo-git.github.io/Portfolio/">Luis Angel</a> 👋</h1>
+<h1 align="center">Hi, I'm <a href="https://luishidalgo-git.github.io/Portfolio/">Luis Angel Hidalgo Vazquez</a> 👋</h1>
+<h3 align="center">Multiplatform Software Engineering Student | Backend Developer</h3>
 </div>
+
 <img src="images/presentaciongit.jpeg">
 
 [![GitHub followers](https://img.shields.io/github/followers/luisHidalgo-git?style=social)](https://github.com/luisHidalgo-git)
+
 ## About me
 
-- ⭐ Github Star ⭐ 
-- 📊​ Backend Developer
-- ✏️ Contact me by [Email](hidalgovazquezluisangel2004@gmail.com)
+I am an ambitious and results-oriented backend developer with experience in multiplatform technologies, international exchange, and advanced English. I am focused on data analysis, secure database management, and the development of reliable software solutions.
+
+I have experience creating administrative software, participating in technical challenges and hackathons, and providing IT support for computer equipment and technical requests. I enjoy solving problems through clear, secure, and well-structured applications.
+
+- 🌎 Based in Monterrey, Nuevo León, Mexico
+- 💻 Backend development and data analysis
+- 🗣️ Advanced English
+- 🔗 [Portfolio](https://luishidalgo-git.github.io/Portfolio/)
+- ✉️ [hidalgovazquezluisangel2004@gmail.com](mailto:hidalgovazquezluisangel2004@gmail.com)
+
+## Skills
+
+```text
+Backend Development          Data Analysis
+Database Management          Software Architecture
+Administrative Systems       Cybersecurity Fundamentals
+Networking                   Technical Support
+Problem Solving              Multiplatform Technologies
+```
+
+## Experience
+
+### IT and Technical Support
+
+- Provided comprehensive support for computer equipment, ensuring operational and network connectivity.
+- Diagnosed and resolved technical incidents through calls, chat, and on-site support.
+- Assisted users and departments with troubleshooting, hardware, software, and network requests.
+
+### HackMT Capital One — 2025
+
+- Participated in a fintech challenge focused on banking technology.
+- Developed an automated savings proposal designed to improve spending analysis and help users organize their finances.
+
+### HackMT MROSYS — 2026
+
+- Collaborated on a strategy for analyzing delivery routes in Monterrey, Nuevo León.
+- Worked with a system of agents running in parallel and incorporating risk factors into decision-making.
+- Integrated sudden risk events to improve route-related decisions.
+
+## Education
+
+- **Greenford College, London** — 2026
+- **Technological Institute of Durango** — Engineering in Multiplatform Software Development, 2022–2025
+
+## Certifications
+
+- **Fortinet Networking Cybersecurity** — 2026
+- **Cisco Networking** — 2026
+- **Technological Institute of Durango**
+  - Implemented a strategy to authorize credit and assign clients to banks.
+  - Applied clustering to analyze user behavior.
+- **State Mathematics and Science Competition** — 2025
+
+## Language
+
+- **English:** Advanced
 
 ## Best *Projects*
 <table>
