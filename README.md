@@ -111,6 +111,7 @@ Problem Solving              Multiplatform Technologies
 </td>       
 
 <td width="50%">
+
 <h3 align="center">Bitcoin Prediction</h3>
 <div align="center">
 <a href="https://github.com/luisHidalgo-git/Credifiel-Bitcoin.git" target="_blank"><img src="images/bitcoin.png" width="400" alt="Bitcoin"></a>
@@ -120,6 +121,40 @@ Problem Solving              Multiplatform Technologies
 </a>
 </p>
 <p>The system will analyse large volumes of historical pricing data, transaction volume, and market indicators to train an algorithm.</p>
+</div>
+                                                                                      
+</td>  
+</table>                                                                                 
+</div>
+<br>
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">COFATECH Durango IT Tickets System</h3>
+<div align="center">
+<a href="https://github.com/KevinMT4/IT-support-ticket-project.git" target="_blank"><img src="images/cofatech.png" width="400" alt="Esimaldar"></a>
+<p>
+<a href="https://github.com/KevinMT4/IT-support-ticket-project.git" target="_blank">
+<img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
+</a>
+</p>
+<p>The system manages the creation of tickets from administative staff in the other departments within the company to the IT department manager to keep track of the taskss performed. </p>
+</div>
+                                                                                      
+</td>       
+
+<td width="50%">
+
+<h3 align="center">Infosys Monterrey Courier</h3>
+<div align="center">
+<a href="https://github.com/Wacasu/HackMTY-Infosys.git" target="_blank"><img src="images/infosys.png" width="400" alt="Bitcoin"></a>
+<p>
+<a href="https://github.com/Wacasu/HackMTY-Infosys.git" target="_blank">
+<img src="https://img.shields.io/badge/C%C3%93DIGO-cfaae0?style=for-the-badge&logo=github&logoColor=black">
+</a>
+</p>
+<p>An asynchronous simulator for delivery agents in Monterrey that compares—side-by-side —a baseline agent against a risk-averse intelligent agent. Both agents run in parallel over the exact same, previously unseen scenario. </p>
 </div>
                                                                                       
 </td>  
